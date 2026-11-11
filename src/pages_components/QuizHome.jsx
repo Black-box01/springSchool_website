@@ -191,7 +191,7 @@ const QuizHome = () => {
   const classOptions = [
     ...Array.from({ length: 1 }, (_, i) => `Creche`),
     ...Array.from({ length: 2 }, (_, i) => `PreNursery${i + 1}`),
-    ...Array.from({ length: 2 }, (_, i) => `Nursery ${i + 1}`),
+    ...Array.from({ length: 3 }, (_, i) => `Nursery ${i + 1}`),
     ...Array.from({ length: 12 }, (_, i) => `Year ${i + 1}`),
   ];
 
