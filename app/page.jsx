@@ -1,3 +1,4 @@
+// Spring Montessori public website and CBT entry point.
 import React from "react";
 import Hero from "../components/Hero";
 import Programs from "../components/Programs";
