@@ -323,10 +323,12 @@ const QuizHome = () => {
                     <div className="form-group mb-4 shadow-input" key={index}>
                       <label htmlFor={`input-${index}`} className="form-label elegant-label">{item.label}</label>
                       <select
+                        id={`input-${index}`}
                         className="form-control elegant-input"
                         value={item.value}
                         onChange={(e) => item.setValue(e.target.value)}
                       >
+                        <option value="" disabled>Select Current Term</option>
                         {item.option.map((op, idx) => (
                           <option key={idx} value={op}>
                             {op}
